@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <title>Bil och Däckcenter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="https://unpkg.com/vue-router@4"></script>
+</head>
+<body>
+  <div id="app" class="app-root">
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="logo-box" @click="$router.push('/')">
+          <h1>Bil och Däckcenter</h1>
+          <p class="tagline">Service, däck och trygg bilvardag</p>
+        </div>
+        <div class="header-image"></div>
+        <div class="header-contact">
+          <span>Öppet vardagar 08.00 till 17.00</span>
+          <span>Tel 0123 456 78</span>
+        </div>
+      </div>
+
+      <nav class="app-nav">
+        <router-link to="/">Hem</router-link>
+        <router-link to="/boka">Boka service</router-link>
+        <router-link to="/bilar">Bilar till salu</router-link>
+        <router-link to="/bokningar">Mina bokningar</router-link>
+        <router-link to="/om-oss">Om oss</router-link>
+      </nav>
+    </header>
+
+    <main class="app-main">
+      <router-view></router-view>
+    </main>
+  </div>
+
+  <!-- Store och vyer -->
+  <script src="store/bookingStore.js"></script>
+
+  <script src="views/HomeView.js"></script>
+  <script src="views/BookServiceView.js"></script>
+  <script src="views/BookingsView.js"></script>
+  <script src="views/CarsView.js"></script>
+  <script src="views/AboutView.js"></script>
+
+  <!-- Router och app -->
+  <script src="router/router.js"></script>
+</body>
+</html>
