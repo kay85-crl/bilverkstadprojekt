@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "brand": "Lincoln",
+    "model": "Navigator",
+    "year": 2024,
+    "price": 899000,
+    "mileage": 150,
+    "fuel": "Bensin",
+    "gear": "Automat",
+    "image": "assets/lincolnnavigator.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Volkswagen",
+    "model": "Bubbla",
+    "year": 1963,
+    "price": 129000,
+    "mileage": 9800,
+    "fuel": "Bensin",
+    "gear": "Manuell",
+    "image": "assets/bubbla.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Volvo",
+    "model": "XC60",
+    "year": 2025,
+    "price": 459000,
+    "mileage": 50,
+    "fuel": "Hybrid",
+    "gear": "Automat",
+    "image": "assets/xc60.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "BMW",
+    "model": "X5",
+    "year": 2022,
+    "price": 629000,
+    "mileage": 2300,
+    "fuel": "Diesel",
+    "gear": "Automat",
+    "image": "assets/bmwx5.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Audi",
+    "model": "A6",
+    "year": 2019,
+    "price": 289000,
+    "mileage": 5900,
+    "fuel": "Bensin",
+    "gear": "Automat",
+    "image": "assets/audia6.jpg"
+  },
+  {
+    "id": 6,
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2023,
+    "price": 399000,
+    "mileage": 400,
+    "fuel": "El",
+    "gear": "Automat",
+    "image": "assets/teslamodel3.jpg"
+  },
+  {
+    "id": 7,
+    "brand": "Toyota",
+    "model": "RAV4",
+    "year": 2021,
+    "price": 329000,
+    "mileage": 3200,
+    "fuel": "Hybrid",
+    "gear": "Automat",
+    "image": "assets/rav4.jpg"
+  },
+  {
+    "id": 8,
+    "brand": "Mercedes",
+    "model": "C200",
+    "year": 2018,
+    "price": 249000,
+    "mileage": 8200,
+    "fuel": "Bensin",
+    "gear": "Automat",
+    "image": "assets/mercedesc200.jpg"
+  },
+  {
+    "id": 9,
+    "brand": "Ford",
+    "model": "Mustang GT",
+    "year": 2017,
+    "price": 379000,
+    "mileage": 6400,
+    "fuel": "Bensin",
+    "gear": "Manuell",
+    "image": "assets/mustanggt.jpg"
+  }
+]

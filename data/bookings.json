@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Sara Håkansson",
+    "email": "saha@hittepamail.com",
+    "phone": "0701234567",
+    "regNo": "CDN951",
+    "serviceType": "Däckbyte",
+    "date": "2025-11-25",
+    "time": "10:30",
+    "status": "bokad",
+    "note": "Byt till vinterdäck"
+  },
+  {
+    "id": 2,
+    "name": "Johan Kask",
+    "email": "johankask@hittepamail.com",
+    "phone": "0707654321",
+    "regNo": "MAJ357",
+    "serviceType": "Oljebyte",
+    "date": "2025-11-26",
+    "time": "14:00",
+    "status": "pågående",
+    "note": ""
+  }
+]

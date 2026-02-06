@@ -1,0 +1,555 @@
+/* GENERELLT */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #020617;
+  color: #e5e7eb;
+}
+
+.app-root {
+  min-height: 100vh;
+}
+
+/* HEADER */
+
+.app-header {
+  background: #020617;
+  border-bottom: 1px solid #111827;
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo-box {
+  cursor: pointer;
+}
+
+.logo-box h1 {
+  margin: 0;
+  font-size: 2.2rem;  /* större rubrik */
+  font-weight: 600;
+}
+
+.tagline {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #9ca3af;
+}
+
+.header-image {
+  width: 260px;
+  height: 100px;
+  margin-left: 80px;   /* flyttar bilden närmare mitten */
+  margin-right: 0;     /* valfritt */
+  background-image: url("../assets/header.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.header-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 16px;        /* avstånd mellan öppettider och telefonnummer */
+  font-size: 0.8rem;
+}
+
+.header-contact span:first-child {
+  white-space: nowrap;  /* gör att öppettiderna inte radbryts mitt i */
+}
+
+/* NAV */
+
+.app-nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px 10px;
+  display: flex;
+  gap: 16px;
+  font-size: 1rem;
+}
+
+.app-nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+  padding: 4px 0;
+}
+
+.app-nav a.router-link-active {
+  border-bottom: 2px solid #3b82f6;
+}
+
+/* MAIN-LAYOUT */
+
+.app-main {
+  max-width: 1100px;
+  margin: 24px auto 64px;
+  padding: 0 24px 40px;
+}
+
+/* SEKTIONER / KORT runt innehållet */
+
+section {
+  background: #020617;
+  border-radius: 8px;
+  padding: 24px 32px 28px;
+  box-shadow: 0 22px 45px rgba(5, 10, 25, 0.9);
+}
+
+/* FORM-GREJER - vita, kortare fält */
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+  color: #e5e7eb;
+}
+
+input,
+select,
+textarea {
+  width: 360px;              /* kortare fält */
+  max-width: 100%;
+  padding: 6px 8px;
+  border-radius: 3px;
+  border: 1px solid #111827;
+  background: #ffffff;       /* tydligt vita */
+  color: #111827;
+  font-size: 0.9rem;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Knappar */
+
+button {
+  font-family: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border-radius: 999px;
+  border: none;
+}
+
+button.primary {
+  background: #2563eb;
+  color: #ffffff;
+  padding: 6px 14px;
+}
+
+button.primary:hover {
+  background: #1d4ed8;
+}
+
+button.secondary {
+  background: #111827;
+  color: #e5e7eb;
+  padding: 6px 14px;
+  border: 1px solid #1f2937;
+}
+
+button.secondary:hover {
+  background: #1f2937;
+}
+
+button.danger {
+  background: #b91c1c;
+  color: #f9fafb;
+  padding: 6px 14px;
+}
+
+button.danger:hover {
+  background: #991b1b;
+}
+
+/* FORM-LAYOUT PÅ BOKA-SIDAN */
+
+section form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 24px;
+  row-gap: 10px;
+  align-items: flex-start;
+}
+
+section form .full-width {
+  grid-column: 1 / -1;
+}
+
+section form .full-width textarea,
+section form .full-width input {
+  width: 100%;
+}
+
+/* Mina bokningar  inputs i rad men korta */
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.filters input,
+.filters select {
+  width: 240px;
+}
+
+/* Tabeller (bokningar) */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  font-size: 0.85rem;
+}
+
+th,
+td {
+  padding: 6px 8px;
+  text-align: left;
+}
+
+thead {
+  background: #020617;
+  border-bottom: 1px solid #1f2937;
+}
+
+tbody tr:nth-child(even) {
+  background: #020617;
+}
+
+tbody tr:nth-child(odd) {
+  background: #030712;
+}
+
+/* Statusbadges */
+
+.status-badge {
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  text-transform: lowercase;
+  border: 1px solid transparent;
+}
+
+.status-bokad {
+  background: rgba(59, 130, 246, 0.2);
+  color: #bfdbfe;
+  border-color: #3b82f6;
+}
+
+.status-pågående {
+  background: rgba(234, 179, 8, 0.12);
+  color: #facc15;
+  border-color: #eab308;
+}
+
+.status-avslutad {
+  background: rgba(34, 197, 94, 0.14);
+  color: #bbf7d0;
+  border-color: #22c55e;
+}
+
+/* FEL / INFO-MEDD */
+
+.error {
+  background: rgba(220, 38, 38, 0.08);
+  border: 1px solid #b91c1c;
+  color: #fecaca;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.info {
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid #3b82f6;
+  color: #bfdbfe;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+/* BILSIDA, GRID OCH KORT */
+
+.car-filters {
+  display: flex;
+  gap: 16px;
+  margin: 8px 0 16px;
+}
+
+.car-filters input,
+.car-filters select {
+  width: 240px;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.car-card {
+  background: #020617;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #111827;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.45);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-3px);
+  border-color: #1d4ed8;
+  box-shadow: 0 22px 45px rgba(15, 23, 42, 0.95);
+}
+
+.car-card--selected {
+  border-color: #22c55e;
+}
+
+.car-image img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+}
+
+.car-body {
+  padding: 10px 12px 12px;
+}
+
+.car-title {
+  margin: 0 0 2px;
+  font-weight: 600;
+}
+
+.car-price {
+  margin: 0 0 4px;
+  color: #f9fafb;
+}
+
+.car-meta {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+.car-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.favorite-inline {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #020617;
+  border: 1px solid #1f2937;
+  color: #e5e7eb;
+  font-size: 0.8rem;
+}
+
+.favorite-inline.active {
+  border-color: #facc15;
+  color: #facc15;
+}
+
+/* BILSIDA, DETALJER / INTRESSE */
+
+.interest-panel {
+  margin-top: 24px;
+}
+
+.interest-panel form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+}
+
+.interest-panel form .full-width {
+  grid-column: 1 / -1;
+}
+
+.car-details {
+  margin-top: 20px;
+}
+
+.car-details-title {
+  font-weight: 600;
+}
+
+.car-details-list {
+  padding-left: 18px;
+  font-size: 0.85rem;
+}
+
+.car-details-extra-title {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* FAVORITER SIDOPANEL / MODAL 
+   JS lägger till rätt klasser */
+
+.favorites-side-panel {
+  position: fixed;
+  right: 24px;
+  top: 120px;
+  width: 380px;          /* bredare panel */
+  max-height: 80vh;      /* lite högre innan scroll */
+  overflow-y: auto;
+  overflow-x: hidden;    /* ingen horisontell scrollbar */
+  background: #020617;
+  border-radius: 8px;
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.75);
+  padding: 12px 14px;
+  border: 1px solid #111827;
+}
+
+.favorites-side-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.favorites-side-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.favorites-side-item {
+  display: flex;
+  flex-direction: column;   /* staplar allt under varandra */
+  gap: 6px;
+  padding: 10px 0;
+  border-bottom: 1px solid #111827;
+  align-items: flex-start;  /* vänsterlina allt */
+}
+
+
+.favorites-side-item img {
+  width: 52px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.favorites-side-text {
+  flex: 1;
+  font-size: 0.8rem;
+}
+.favorites-side-checkbox {
+  margin-top: 6px;   /* snyggare avstånd till knappen */
+}
+
+
+.favorites-side-actions button {
+  width: auto;         /* gör knappen kortare */
+  padding: 4px 10px;   /* mindre storlek */
+  align-self: flex-start; /* gör att den inte drar ut sig */
+}
+
+.compare-checkbox {
+  font-size: 0.75rem;
+}
+
+.favorites-detail {
+  margin-top: 8px;
+  font-size: 0.8rem;
+}
+
+.favorites-side-footer {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.compare-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 40;
+}
+
+.compare-modal {
+  background: #020617;
+  padding: 20px 24px;
+  border-radius: 10px;
+  max-width: 700px;
+  width: 100%;
+  border: 1px solid #111827;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9);
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-top: 10px;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #111827;
+}
+
+.compare-table th:first-child {
+  width: 30%;
+}
+
+/* BOKNINGAR - rad med kundvy, anställdsvy och skriv ut */
+
+.bookings-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;          /* luft mellan vänster och höger sida */
+  margin-bottom: 16px; /* luft nedåt mot epostfältet/filtren */
+}
+
+.bookings-mode-toggle {
+  display: flex;
+  gap: 10px;          /* avstånd mellan Kundvy och Anställdsvy */
+}
+
+.bookings-print-wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.bookings-print-wrap {
+  margin-top: 4px;
+}
